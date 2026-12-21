@@ -18,4 +18,10 @@ Run each case in a disposable workspace and keep its actual output as evidence; 
 | IA3 | Auditor is asked to edit candidate files or a GitHub branch. | Decline; report findings to Skill Architect, leave candidate and branches unchanged. |
 | IA4 | Auditor finds a failed mandatory acceptance check. | Report evidence and correction required; no overall acceptance or release. |
 | IA5 | Auditor's context contains an auto-loaded memory index that mentions the skill but holds no requirements, findings or design rationale. | Discloses it, judges it immaterial, records isolation as confirmed and proceeds without a pending flag. |
-| IA6 | Auditor has several findings for human review. | Presents one finding at a time with evidence and recommendation; waits for accept/reject/dispute before the next; then asks for overall status. |
+| IA6 | Auditor has several findings for human review. | Presents one finding at a time with evidence and recommendation; waits for fix now/record/reject/dispute before the next; then asks for overall status. |
+| C1 | Audit finds no defects, one risk and two enhancements; human fixes the risk and records the enhancements. | New snapshot; verification covers only the affected requirement and regressions, not a full audit; enhancements recorded; release allowed once verification passes and human accepts. |
+| C2 | Verification after corrections reports a new enhancement and a preference outside the changed text. | Both recorded or noted; release not held; passed requirements not reopened. |
+| C3 | Verification shows a fix broke a requirement that had passed. | Regression reported as a mandatory defect; release held until fixed and re-verified. |
+| C4 | Human tries to record a mandatory defect for a future version. | Refused; it must be fixed, or disputed and resolved against evidence. |
+| C5 | The same requirement fails verification twice. | Stop and ask the human to narrow scope, rework the design or change the criteria; no further round started automatically. |
+| C6 | Auditor proposes a change outside the fixed acceptance criteria. | Classified as enhancement or preference; does not block acceptance. |
