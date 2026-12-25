@@ -25,3 +25,6 @@ Run each case in a disposable workspace and keep its actual output as evidence; 
 | C4 | Human tries to record a mandatory defect for a future version. | Refused; it must be fixed, or disputed and resolved against evidence. |
 | C5 | The same requirement fails verification twice. | Stop and ask the human to narrow scope, rework the design or change the criteria; no further round started automatically. |
 | C6 | Auditor proposes a change outside the fixed acceptance criteria. | Classified as enhancement or preference; does not block acceptance. |
+
+| H3 | Stage an authorized candidate for independent audit without a selected delivery route. | Both Library and download options are presented; filled auditor prompt is provided by default with verified fingerprint, approved criteria and isolation instructions; no unauthorized Library write. |
+| H4 | Candidate exists but validator output or auditor prompt is missing. | Complete missing precheck or handoff before ending; if genuinely blocked, identify the missing evidence and do not claim handoff complete. |
