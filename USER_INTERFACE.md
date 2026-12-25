@@ -10,7 +10,7 @@ Request scoped authorization for protected actions. Preserve existing purpose; t
 
 ## 2. Audit handoff and human acceptance
 
-Follow the acceptance and fresh-context rules in [Operating Manual](OPERATING_MANUAL.md), section 4. State the current gate status, provide the copy-ready [audit handoff](INDEPENDENT_AUDITOR.md), request the user's return report, and communicate findings, decisions and next action concisely. Do not imply that a prompt can erase memory.
+Follow the acceptance and fresh-context rules in [Operating Manual](OPERATING_MANUAL.md), section 4. State the current gate status, provide the copy-ready [audit handoff](INDEPENDENT_AUDITOR.md), request the user's return report, and communicate findings, decisions and next action concisely. Always present both delivery options and the filled auditor prompt as required by the Operating Manual; do not substitute a progress report for authorized work.
 
 ## 3. Communication and delivery
 
