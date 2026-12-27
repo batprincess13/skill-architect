@@ -1,7 +1,7 @@
 # Skill Architect
 
 **Author:** JenX  
-**Status:** v2.0.0 (released 2026-12-17)  
+**Status:** Continuous improvement candidate (unreleased; based on v2.0.0)  
 **License:** [MIT](LICENSE)
 
 Builds, repairs, audits and maintains AI skills, with an independent audit and human acceptance before any new or revised skill is released.
@@ -12,6 +12,7 @@ Builds, repairs, audits and maintains AI skills, with an independent audit and h
 - [OPERATING_MANUAL.md](OPERATING_MANUAL.md) — modes, design method, audit and release workflow.
 - [USER_INTERFACE.md](USER_INTERFACE.md) — questions, approvals and communication.
 - [INDEPENDENT_AUDITOR.md](INDEPENDENT_AUDITOR.md) — auditor instructions, run in a separate conversation.
+- [Continuous improvement](improvements/CONTINUOUS_IMPROVEMENT.md) — independent proposal and owner-approval workflow.
 - [TEST_CASES.md](TEST_CASES.md) — retained test cases.
 - [tools/validate_skill.py](tools/validate_skill.py) — read-only structural validator (Python 3, standard library).
 - [tests/test_validate_skill.py](tests/test_validate_skill.py) — validator unit tests.
